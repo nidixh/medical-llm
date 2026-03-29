@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local archives
+*.zip
+
+# Optional: generated indexes or local data artifacts
+# Uncomment if these are recreated locally and should not be versioned
+# store/
+# index/
+# vectorstore/
+
+# Optional: large PDF/data files only if you do NOT want them in GitHub
+# data/*.pdf
